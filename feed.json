@@ -1,0 +1,569 @@
+{
+ "version": 1,
+ "blocked_mod_ids": [],
+ "trending_searches": [
+  "furniture",
+  "shaders",
+  "cars",
+  "dragons",
+  "backpack",
+  "realistic",
+  "horror",
+  "survival",
+  "skyblock",
+  "lucky block",
+  "minimap",
+  "texture pack"
+ ],
+ "setup_themes": [
+  {
+   "key": "survival",
+   "name": "Survival",
+   "emoji": "🏕️",
+   "names": {
+    "pt": "Sobrevivência",
+    "es": "Supervivencia",
+    "ru": "Выживание",
+    "id": "Survival"
+   }
+  },
+  {
+   "key": "visuals",
+   "name": "Visuals",
+   "emoji": "✨",
+   "names": {
+    "pt": "Visual",
+    "es": "Gráficos",
+    "ru": "Графика",
+    "id": "Visual"
+   }
+  },
+  {
+   "key": "mobs",
+   "name": "Creatures",
+   "emoji": "🐺",
+   "names": {
+    "pt": "Criaturas",
+    "es": "Criaturas",
+    "ru": "Существа",
+    "id": "Makhluk"
+   }
+  },
+  {
+   "key": "horror",
+   "name": "Horror",
+   "emoji": "👻",
+   "names": {
+    "pt": "Terror",
+    "es": "Terror",
+    "ru": "Хоррор",
+    "id": "Horor"
+   }
+  },
+  {
+   "key": "fantasy",
+   "name": "Fantasy",
+   "emoji": "🐉",
+   "names": {
+    "pt": "Fantasia",
+    "es": "Fantasía",
+    "ru": "Фэнтези",
+    "id": "Fantasi"
+   }
+  },
+  {
+   "key": "challenge",
+   "name": "Challenges",
+   "emoji": "☁️",
+   "names": {
+    "pt": "Desafios",
+    "es": "Desafíos",
+    "ru": "Испытания",
+    "id": "Tantangan"
+   }
+  },
+  {
+   "key": "skins",
+   "name": "Skins",
+   "emoji": "👕",
+   "names": {
+    "pt": "Skins",
+    "es": "Skins",
+    "ru": "Скины",
+    "id": "Skin"
+   }
+  }
+ ],
+ "setups": [
+  {
+   "id": 1,
+   "slug": "survival-plus",
+   "title": "Survival+ Starter",
+   "description": "Small upgrades that make every survival world smoother: real light from torches, faster tree chopping, tidy chests, a minimap and a grave that keeps your items.",
+   "theme": "survival",
+   "picks": [
+    {
+     "mod_id": 1575969,
+     "role": "Dynamic light",
+     "roles": {
+      "pt": "Luz dinâmica",
+      "es": "Luz dinámica",
+      "ru": "Динамический свет",
+      "id": "Cahaya dinamis"
+     }
+    },
+    {
+     "mod_id": 1137926,
+     "role": "Fast tree chopping",
+     "roles": {
+      "pt": "Corte rápido de árvores",
+      "es": "Tala rápida",
+      "ru": "Быстрая рубка",
+      "id": "Tebang pohon cepat"
+     }
+    },
+    {
+     "mod_id": 1034810,
+     "role": "Item sorting",
+     "roles": {
+      "pt": "Organizar itens",
+      "es": "Ordenar objetos",
+      "ru": "Сортировка вещей",
+      "id": "Sortir item"
+     }
+    },
+    {
+     "mod_id": 1335024,
+     "role": "Minimap",
+     "roles": {
+      "pt": "Minimapa",
+      "es": "Minimapa",
+      "ru": "Миникарта",
+      "id": "Minimap"
+     }
+    },
+    {
+     "mod_id": 1514542,
+     "role": "Keep items on death",
+     "roles": {
+      "pt": "Manter itens ao morrer",
+      "es": "Conservar objetos al morir",
+      "ru": "Вещи после смерти",
+      "id": "Simpan item saat mati"
+     }
+    }
+   ],
+   "l10n": {
+    "pt": {
+     "title": "Sobrevivência+ Inicial",
+     "description": "Pequenas melhorias que deixam qualquer mundo de sobrevivência mais fácil: luz real das tochas, cortar árvores mais rápido, baús organizados, minimapa e um túmulo que guarda seus itens."
+    },
+    "es": {
+     "title": "Supervivencia+ Inicial",
+     "description": "Pequeñas mejoras que hacen cualquier mundo de supervivencia más cómodo: luz real de las antorchas, talar árboles más rápido, cofres ordenados, un minimapa y una tumba que guarda tus objetos."
+    },
+    "ru": {
+     "title": "Выживание+ Старт",
+     "description": "Небольшие улучшения для любого мира выживания: настоящий свет от факелов, быстрая рубка деревьев, порядок в сундуках, миникарта и могила, которая сохраняет вещи."
+    },
+    "id": {
+     "title": "Survival+ Pemula",
+     "description": "Peningkatan kecil yang bikin dunia survival lebih nyaman: cahaya obor sungguhan, tebang pohon lebih cepat, peti rapi, minimap, dan kuburan yang menyimpan barangmu."
+    }
+   }
+  },
+  {
+   "id": 2,
+   "slug": "pretty-and-smooth",
+   "title": "Pretty & Smooth",
+   "description": "Make Minecraft look stunning without lag: vibrant shaders, an FPS boost, moving light and a building helper.",
+   "theme": "visuals",
+   "picks": [
+    {
+     "mod_id": 1463324,
+     "role": "Shaders",
+     "roles": {
+      "pt": "Shaders",
+      "es": "Shaders",
+      "ru": "Шейдеры",
+      "id": "Shader"
+     }
+    },
+    {
+     "mod_id": 1329273,
+     "role": "FPS boost",
+     "roles": {
+      "pt": "Mais FPS",
+      "es": "Más FPS",
+      "ru": "Больше FPS",
+      "id": "FPS naik"
+     }
+    },
+    {
+     "mod_id": 1575969,
+     "role": "Dynamic light",
+     "roles": {
+      "pt": "Luz dinâmica",
+      "es": "Luz dinámica",
+      "ru": "Динамический свет",
+      "id": "Cahaya dinamis"
+     }
+    },
+    {
+     "mod_id": 1341505,
+     "role": "Building helper",
+     "roles": {
+      "pt": "Ajuda na construção",
+      "es": "Ayuda para construir",
+      "ru": "Помощь в стройке",
+      "id": "Bantuan membangun"
+     }
+    }
+   ],
+   "l10n": {
+    "pt": {
+     "title": "Bonito e Fluido",
+     "description": "Deixe o Minecraft lindo sem travar: shaders vibrantes, mais FPS, luz em movimento e um ajudante de construção."
+    },
+    "es": {
+     "title": "Bonito y Fluido",
+     "description": "Haz que Minecraft se vea increíble sin lag: shaders vibrantes, más FPS, luz en movimiento y un ayudante de construcción."
+    },
+    "ru": {
+     "title": "Красиво и плавно",
+     "description": "Красивый Minecraft без лагов: яркие шейдеры, больше FPS, живой свет и помощник для строительства."
+    },
+    "id": {
+     "title": "Cantik & Lancar",
+     "description": "Bikin Minecraft keren tanpa lag: shader cerah, FPS naik, cahaya bergerak, dan pembantu membangun."
+    }
+   }
+  },
+  {
+   "id": 3,
+   "slug": "wild-creatures",
+   "title": "Wild Creatures",
+   "description": "Fill your world with life: dozens of new animals, smarter villagers, loyal horses and tiny pet companions.",
+   "theme": "mobs",
+   "picks": [
+    {
+     "mod_id": 1356144,
+     "role": "New animals",
+     "roles": {
+      "pt": "Animais novos",
+      "es": "Animales nuevos",
+      "ru": "Новые животные",
+      "id": "Hewan baru"
+     }
+    },
+    {
+     "mod_id": 1553947,
+     "role": "Smarter villagers",
+     "roles": {
+      "pt": "Aldeões mais espertos",
+      "es": "Aldeanos más listos",
+      "ru": "Умные жители",
+      "id": "Penduduk lebih pintar"
+     }
+    },
+    {
+     "mod_id": 1746779,
+     "role": "Horses that stay",
+     "roles": {
+      "pt": "Cavalos imortais",
+      "es": "Caballos inmortales",
+      "ru": "Бессмертные лошади",
+      "id": "Kuda abadi"
+     }
+    },
+    {
+     "mod_id": 1706562,
+     "role": "Pet companions",
+     "roles": {
+      "pt": "Pets companheiros",
+      "es": "Mascotas compañeras",
+      "ru": "Питомцы-компаньоны",
+      "id": "Teman peliharaan"
+     }
+    }
+   ],
+   "l10n": {
+    "pt": {
+     "title": "Criaturas Selvagens",
+     "description": "Encha seu mundo de vida: dezenas de animais novos, aldeões mais espertos, cavalos fiéis e pequenos pets."
+    },
+    "es": {
+     "title": "Criaturas Salvajes",
+     "description": "Llena tu mundo de vida: decenas de animales nuevos, aldeanos más listos, caballos fieles y pequeñas mascotas."
+    },
+    "ru": {
+     "title": "Дикие существа",
+     "description": "Наполните мир жизнью: десятки новых животных, умные жители, верные лошади и маленькие питомцы."
+    },
+    "id": {
+     "title": "Makhluk Liar",
+     "description": "Isi duniamu dengan kehidupan: puluhan hewan baru, penduduk desa lebih pintar, kuda setia, dan hewan peliharaan kecil."
+    }
+   }
+  },
+  {
+   "id": 4,
+   "slug": "horror-night",
+   "title": "Horror Night",
+   "description": "For brave players only: stalkers, dwellers and creatures that hunt you after dark. Best played with the lights off.",
+   "theme": "horror",
+   "picks": [
+    {
+     "mod_id": 1567781,
+     "role": "Story mob",
+     "roles": {
+      "pt": "Mob com história",
+      "es": "Mob con historia",
+      "ru": "Моб с историей",
+      "id": "Mob berkisah"
+     }
+    },
+    {
+     "mod_id": 1657658,
+     "role": "Stalkers",
+     "roles": {
+      "pt": "Perseguidores",
+      "es": "Acosadores",
+      "ru": "Преследователи",
+      "id": "Penguntit"
+     }
+    },
+    {
+     "mod_id": 1562559,
+     "role": "Dweller",
+     "roles": {
+      "pt": "Habitante",
+      "es": "Morador",
+      "ru": "Обитатель",
+      "id": "Penghuni"
+     }
+    },
+    {
+     "mod_id": 1733323,
+     "role": "Hollow creature",
+     "roles": {
+      "pt": "Criatura oca",
+      "es": "Criatura hueca",
+      "ru": "Пустое существо",
+      "id": "Makhluk hampa"
+     }
+    }
+   ],
+   "l10n": {
+    "pt": {
+     "title": "Noite de Terror",
+     "description": "Só para jogadores corajosos: perseguidores, habitantes sombrios e criaturas que caçam você no escuro. Melhor com a luz apagada."
+    },
+    "es": {
+     "title": "Noche de Terror",
+     "description": "Solo para valientes: acosadores, moradores oscuros y criaturas que te cazan de noche. Mejor con la luz apagada."
+    },
+    "ru": {
+     "title": "Ночь ужасов",
+     "description": "Только для смелых: преследователи, обитатели тьмы и существа, которые охотятся ночью. Лучше играть без света."
+    },
+    "id": {
+     "title": "Malam Horor",
+     "description": "Khusus pemain pemberani: penguntit, penghuni gelap, dan makhluk yang memburumu di malam hari. Paling seru dengan lampu mati."
+    }
+   }
+  },
+  {
+   "id": 5,
+   "slug": "adventure-and-fantasy",
+   "title": "Adventure & Fantasy",
+   "description": "A whole new dimension, magical forests, an RPG modpack and gear upgrades for a real adventure.",
+   "theme": "fantasy",
+   "picks": [
+    {
+     "mod_id": 1713398,
+     "role": "New dimension",
+     "roles": {
+      "pt": "Nova dimensão",
+      "es": "Nueva dimensión",
+      "ru": "Новое измерение",
+      "id": "Dimensi baru"
+     }
+    },
+    {
+     "mod_id": 1145412,
+     "role": "New forests",
+     "roles": {
+      "pt": "Florestas novas",
+      "es": "Bosques nuevos",
+      "ru": "Новые леса",
+      "id": "Hutan baru"
+     }
+    },
+    {
+     "mod_id": 1222893,
+     "role": "RPG modpack",
+     "roles": {
+      "pt": "Modpack RPG",
+      "es": "Modpack RPG",
+      "ru": "RPG-сборка",
+      "id": "Modpack RPG"
+     }
+    },
+    {
+     "mod_id": 1684214,
+     "role": "Gear upgrades",
+     "roles": {
+      "pt": "Melhorar itens",
+      "es": "Mejorar objetos",
+      "ru": "Улучшение вещей",
+      "id": "Upgrade item"
+     }
+    }
+   ],
+   "l10n": {
+    "pt": {
+     "title": "Aventura e Fantasia",
+     "description": "Uma nova dimensão, florestas mágicas, um modpack de RPG e melhorias de equipamento para uma aventura de verdade."
+    },
+    "es": {
+     "title": "Aventura y Fantasía",
+     "description": "Una nueva dimensión, bosques mágicos, un modpack RPG y mejoras de equipo para una aventura de verdad."
+    },
+    "ru": {
+     "title": "Приключения и фэнтези",
+     "description": "Новое измерение, волшебные леса, RPG-сборка и улучшения снаряжения для настоящего приключения."
+    },
+    "id": {
+     "title": "Petualangan & Fantasi",
+     "description": "Dimensi baru, hutan ajaib, modpack RPG, dan upgrade perlengkapan untuk petualangan sungguhan."
+    }
+   }
+  },
+  {
+   "id": 6,
+   "slug": "skyblock-challenge",
+   "title": "Skyblock Challenge",
+   "description": "Start on one block in the sky. Lucky blocks and overpowered drops make every run different.",
+   "theme": "challenge",
+   "picks": [
+    {
+     "mod_id": 1244737,
+     "role": "Lucky skyblock map",
+     "roles": {
+      "pt": "Mapa skyblock da sorte",
+      "es": "Mapa skyblock de la suerte",
+      "ru": "Карта лаки-скайблок",
+      "id": "Map lucky skyblock"
+     }
+    },
+    {
+     "mod_id": 1668799,
+     "role": "Modern skyblock map",
+     "roles": {
+      "pt": "Mapa skyblock moderno",
+      "es": "Mapa skyblock moderno",
+      "ru": "Современный скайблок",
+      "id": "Map skyblock modern"
+     }
+    },
+    {
+     "mod_id": 1776778,
+     "role": "Lucky blocks",
+     "roles": {
+      "pt": "Lucky blocks",
+      "es": "Lucky blocks",
+      "ru": "Лаки-блоки",
+      "id": "Lucky block"
+     }
+    },
+    {
+     "mod_id": 1635699,
+     "role": "OP block drops",
+     "roles": {
+      "pt": "Drops poderosos",
+      "es": "Drops poderosos",
+      "ru": "Мощный дроп",
+      "id": "Drop OP"
+     }
+    }
+   ],
+   "l10n": {
+    "pt": {
+     "title": "Desafio Skyblock",
+     "description": "Comece num bloco no céu. Lucky blocks e drops poderosos deixam cada partida diferente."
+    },
+    "es": {
+     "title": "Desafío Skyblock",
+     "description": "Empieza en un bloque en el cielo. Los lucky blocks y los drops poderosos hacen cada partida distinta."
+    },
+    "ru": {
+     "title": "Скайблок-испытание",
+     "description": "Начните на одном блоке в небе. Лаки-блоки и мощный дроп делают каждую игру новой."
+    },
+    "id": {
+     "title": "Tantangan Skyblock",
+     "description": "Mulai dari satu blok di langit. Lucky block dan drop OP bikin setiap permainan berbeda."
+    }
+   }
+  },
+  {
+   "id": 7,
+   "slug": "fresh-skins",
+   "title": "Fresh Skins",
+   "description": "Stand out on any server: a 100+ skin super pack plus 4D and 5D designs.",
+   "theme": "skins",
+   "picks": [
+    {
+     "mod_id": 1348777,
+     "role": "100+ skins",
+     "roles": {
+      "pt": "Mais de 100 skins",
+      "es": "Más de 100 skins",
+      "ru": "100+ скинов",
+      "id": "100+ skin"
+     }
+    },
+    {
+     "mod_id": 1701132,
+     "role": "5D skins",
+     "roles": {
+      "pt": "Skins 5D",
+      "es": "Skins 5D",
+      "ru": "5D скины",
+      "id": "Skin 5D"
+     }
+    },
+    {
+     "mod_id": 1698915,
+     "role": "4D skins",
+     "roles": {
+      "pt": "Skins 4D",
+      "es": "Skins 4D",
+      "ru": "4D скины",
+      "id": "Skin 4D"
+     }
+    }
+   ],
+   "l10n": {
+    "pt": {
+     "title": "Skins Novas",
+     "description": "Destaque-se em qualquer servidor: um superpacote com mais de 100 skins e modelos 4D e 5D."
+    },
+    "es": {
+     "title": "Skins Nuevas",
+     "description": "Destaca en cualquier servidor: un superpack con más de 100 skins y diseños 4D y 5D."
+    },
+    "ru": {
+     "title": "Свежие скины",
+     "description": "Выделяйтесь на любом сервере: суперпак из 100+ скинов и 4D и 5D дизайны."
+    },
+    "id": {
+     "title": "Skin Keren",
+     "description": "Tampil beda di server mana pun: super pack 100+ skin plus desain 4D dan 5D."
+    }
+   }
+  }
+ ],
+ "news": []
+}
